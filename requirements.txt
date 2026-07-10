@@ -1,0 +1,7 @@
+# Testing Suite
+pytest==8.2.2
+pytest-asyncio==0.23.7
+
+# Opcional: Calidad de código y PEP8 (Excelente para asegurar el 100 en Presentación)
+black==24.4.2
+flake8==7.1.0
